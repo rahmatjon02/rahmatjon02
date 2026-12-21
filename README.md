@@ -24,7 +24,7 @@ Currently learning **C# and .NET**.
 | [**stadion.tj**](https://stadion.tj) | Online booking of sports halls in Dushanbe | Next.js, NestJS, PostgreSQL, Prisma |
 | [**tarjuma.tj**](https://tarjuma.tj) | Online translation agency: order, payment and delivery | Next.js, PostgreSQL, Prisma |
 | [**Mutolia**](https://mutolia-tj.vercel.app) | Free online library of Tajik and world literature | Next.js, ASP.NET Core, PostgreSQL |
-| [**kids.softclub.tj**](https://kids.softclub.tj) | Website of SoftClub Kids, programming courses for children (team project) | Next.js, Tailwind CSS |
+| [**kids.softclub.tj**](https://kids.softclub.tj) | Website of SoftClub Kids, programming courses for children | Next.js, Tailwind CSS |
 | [**aplus.tj**](https://aplus.tj) | Platform of the A Plus Education Center (I built the frontend) | Next.js, Redux Toolkit, MUI |
 
 ### 🚀 Open-source projects
